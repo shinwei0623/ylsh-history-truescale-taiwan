@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans TC', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-serif-medieval {
+  font-family: 'Cinzel', 'Noto Serif TC', Georgia, serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Textbook subtle millimeter grid */
+.bg-textbook-grid {
+  background-image:
+    linear-gradient(to right, rgba(2, 132, 199, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(2, 132, 199, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Aged vellum subtle grain/vignette for High School Medieval Scroll theme */
+.bg-parchment-scroll {
+  background-color: #f4ecd8;
+  background-image:
+    radial-gradient(ellipse at 50% 45%, rgba(255, 250, 236, 0.55) 0%, rgba(224, 206, 168, 0.45) 100%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(120, 88, 46, 0.025) 0px,
+      rgba(120, 88, 46, 0.025) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+}
+
+/* Soft polka-warm paper for Elementary Capybara theme */
+.bg-capybara-paper {
+  background-color: #fffbf2;
+  background-image: radial-gradient(rgba(217, 119, 6, 0.07) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Custom range slider polish */
+input[type='range'].carto-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  outline: none;
+}
+
+input[type='range'].carto-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s ease;
+}
+
+input[type='range'].carto-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

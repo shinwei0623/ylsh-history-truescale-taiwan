@@ -1,0 +1,6 @@
+{
+  "name": "TrueScale Taiwan — 台灣真實比例尺與地圖投影實驗室",
+  "description": "互動式地圖投影與真實面積對比教學平台，透過即時墨卡托與等積投影演算法拖曳台灣至世界各地，破解高緯度面積失真迷思並探索歷史疆域與國家尺度。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
